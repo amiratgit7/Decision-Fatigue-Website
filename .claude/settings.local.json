@@ -4,7 +4,8 @@
       "Bash(git -C \"C:/Users/fahad/OneDrive/Desktop/Decision Fatigue/Decision-Fatigue\" status)",
       "Bash(git -C \"C:/Users/fahad/OneDrive/Desktop/Decision Fatigue/Decision-Fatigue\" log --oneline -5)",
       "Bash(git -C \"C:/Users/fahad/OneDrive/Desktop/Decision Fatigue/Decision-Fatigue\" remote -v)",
-      "Bash(gh auth *)"
+      "Bash(gh auth *)",
+      "Bash(gh pr create --title 'Make app fully responsive across mobile, tablet, and desktop' --body ' *)"
     ]
   }
 }
